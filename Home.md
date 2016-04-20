@@ -13,3 +13,5 @@ Having trouble debugging the VSIX package? Try this:
 [Source](http://stackoverflow.com/a/17638350/215042)
 
 This particular information is stored in the `.csproj.user` file, which isn't stored in Git/TFS.
+
+Other useful help/tips can be found [here](http://blog.comealive.io/Vsix-extension-could-not-be-found/) ([mirror](http://archive.is/KbijJ)).
